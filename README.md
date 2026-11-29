@@ -40,7 +40,7 @@ The application automatically calculates total marks, average, grade, and pass/f
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/priyanga-data/Student-Report-Card-Generator)
 ```
 
 ### 2. Navigate to the Project Folder
