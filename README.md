@@ -88,12 +88,18 @@ Student-Report-Card-Generator/
 
 ## 📸 Application Screenshots
 
-Add your application screenshots here to demonstrate:
 
-- Student details input page.
-- Subject-wise performance table.
-- Academic performance section.
-- Downloadable PDF report card.
+
+### 1. Home Page
+![Home Page](Home%20page.png)
+
+### 2. Generate Report
+![Generate Report](Generate%20Report.png)
+
+### 3. PDF Report
+![PDF Report](Report%20PDF.png)
+
+
 
 ## 🌐 Live Application
 
