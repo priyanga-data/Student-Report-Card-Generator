@@ -108,6 +108,7 @@ Replace the placeholder with your deployed Streamlit application URL.
 To simplify student academic performance evaluation and report generation using Python and Streamlit.
 
 ## 👩‍💻 Developed By
+Priyanga
 
-**Student Report Card Generator Project**
+
 
